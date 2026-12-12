@@ -1,0 +1,1 @@
+# Dataset folder\n\nPlace your authorized source CSV here and name it `world_population.csv`.\nThe notebook expects this exact path: `data/world_population.csv`.\nThe dataset is not bundled because no source CSV was attached to this chat.\n
